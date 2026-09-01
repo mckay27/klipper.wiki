@@ -11,8 +11,6 @@ Info for Klipper Configuration on my 350mm Voron 2.4 built from a Formbot kit in
     - [User Manual](https://github.com/bigtreetech/Manta-M8P/blob/master/V2.0/BIGTREETECH%20MANTA%20M8P%20V2.0%20User%20Manual.pdf)
 - Raspberry PI CM5 4Gb RAM Lite (no eMMC)
 
-[Manual](
-
 # Toolhead
 - EBB SB2209 CAN RP2040
     - [Documentation](https://github.com/bigtreetech/EBB/tree/master/EBB%20SB2209%20CAN%20(RP2040))
