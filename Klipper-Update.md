@@ -36,6 +36,8 @@ Use following options
     - (5) CAN TX gpio number
     - (1000000) CAN bus speed
 
+[Reference](https://canbus.esoterical.online/toolhead_flashing/common_hardware/BigTreeTech%20SB2209%20(RP2040)/README.html)
+
 `make`
 
 [Esoterical Guide](https://canbus.esoterical.online/toolhead_flashing.html)
