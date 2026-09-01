@@ -5,6 +5,7 @@ Both boards have Katapult bootloader installed
 # Main Board
 
 # Toolhead
+Ensure klipper service is stopped `https://canbus.esoterical.online/toolhead_flashing.html`\
 From Klipper directory (`~/klipper`)\
 `make menuconfig`
 
