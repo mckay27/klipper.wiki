@@ -5,7 +5,7 @@ Both boards have Katapult bootloader installed
 # Main Board
 
 # Toolhead
-Ensure klipper service is stopped `https://canbus.esoterical.online/toolhead_flashing.html`\
+Ensure klipper service is stopped `sudo service klipper stop`\
 From Klipper directory (`~/klipper`)\
 `make menuconfig`
 
@@ -23,3 +23,5 @@ Use following options
 From Katapult scripts directory (`~/katapult/scripts`)\
 Get toolhead board UUID from printer.cfg\
 Upload FW `python3 flash_can.py -i can0 -f ~/klipper/out/klipper.bin -u *UUID*`
+
+[Esoteric Guide](https://canbus.esoterical.online/toolhead_flashing.html)
