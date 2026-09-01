@@ -1,0 +1,1 @@
+How to update Klipper on Main board and Toolhead board
