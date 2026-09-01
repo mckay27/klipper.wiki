@@ -6,7 +6,7 @@ Both boards have Katapult bootloader installed
 
 # Toolhead
 From Klipper directory (`~/klipper`)\
-`make menuconfig`\
+`make menuconfig`
 
 Use following options
 - Micro-controller Architecture (Raspberry Pi RP2040/RP235x)
