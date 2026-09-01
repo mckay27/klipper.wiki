@@ -7,12 +7,14 @@ Both boards have Katapult bootloader installed
 # Toolhead
 From Klipper directory (`~/klipper`)\
 `make menuconfig`\
+
 Use following options
 - Bootloader offset (16KiB bootloader)
 - Communication interface (CAN bus)
     - (4) CAN RX gpio number
     - (5) CAN TX gpio number
-    - (1000000) CAN bus speed\
+    - (1000000) CAN bus speed
+
 `make`
 
 From Katapult scripts directory (`~/Katapult/scripts`)\
