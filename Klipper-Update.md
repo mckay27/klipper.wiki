@@ -5,16 +5,16 @@ Both boards have Katapult bootloader installed
 # Main Board
 
 # Toolhead
-From Klipper directory (`~/klipper`)
-`make menuconfig`
-Use following options
+From Klipper directory (`~/klipper`)\
+`make menuconfig`\
+Use following options\
 - Bootloader offset (16KiB bootloader)
 - Communication interface (CAN bus)
     - (4) CAN RX gpio number
     - (5) CAN TX gpio number
     - (1000000) CAN bus speed
-`make`
+`make`\
 
-From Katapult scripts directory (`~/Katapult/scripts`)\n
-Query for device `python3 flash_can.py -i can0 -q` and record UUID
-Upload FW `python3 flash_can.py -i can0 -f ~/klipper/out/klipper.bin -u *UUID*`
+From Katapult scripts directory (`~/Katapult/scripts`)\
+Query for device `python3 flash_can.py -i can0 -q` and record UUID\
+Upload FW `python3 flash_can.py -i can0 -f ~/klipper/out/klipper.bin -u *UUID*`\
