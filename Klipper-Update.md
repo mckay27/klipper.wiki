@@ -13,10 +13,14 @@ Use following options
 - Bootloader offset (128KiB bootlader)
 - Clock Reference (25 MHz crystal)
 - Communication interface (USB to CAN bus bridge (USB on PA11/PA12))
-- CAN bus interface (CAN bus (on ))
+- CAN bus interface (CAN bus (on PD0/PD1))
 - (1000000) CAN bus speed
 
-`make` 
+[Reference](https://canbus.esoterical.online/mainboard_flashing/common_hardware/BigTreeTech%20Manta%20M8P%20v2.0/README.html)
+
+`make`
+
+[Esoterical Guide](https://canbus.esoterical.online/mainboard_flashing)
 
 # Toolhead
 Ensure klipper service is stopped `sudo service klipper stop`\
@@ -34,8 +38,9 @@ Use following options
 
 `make`
 
+# Flashing to board
 From Katapult scripts directory (`~/katapult/scripts`)\
 Get toolhead board UUID from printer.cfg\
 Upload FW `python3 flash_can.py -i can0 -f ~/klipper/out/klipper.bin -u *UUID*`
 
-[Esoteric Guide](https://canbus.esoterical.online/toolhead_flashing.html)
+[Esoterical Guide](https://canbus.esoterical.online/toolhead_flashing.html)
