@@ -20,5 +20,5 @@ Use following options
 `make`
 
 From Katapult scripts directory (`~/katapult/scripts`)\
-Query for device `python3 flash_can.py -i can0 -q` and record UUID\
+Get toolhead board UUID from printer.cfg\
 Upload FW `python3 flash_can.py -i can0 -f ~/klipper/out/klipper.bin -u *UUID*`
