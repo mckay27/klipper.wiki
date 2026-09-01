@@ -43,4 +43,4 @@ Use following options
 # Flashing to board
 From Katapult scripts directory (`~/katapult/scripts`)\
 Get toolhead board UUID from printer.cfg\
-Upload FW `python3 flash_can.py -i can0 -f ~/klipper/out/klipper.bin -u *UUID*`
+Upload FW `python3 flashtool.py -i can0 -f ~/klipper/out/klipper.bin -u *UUID*`
