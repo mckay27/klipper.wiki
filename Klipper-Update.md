@@ -38,9 +38,9 @@ Use following options
 
 `make`
 
+[Esoterical Guide](https://canbus.esoterical.online/toolhead_flashing.html)
+
 # Flashing to board
 From Katapult scripts directory (`~/katapult/scripts`)\
 Get toolhead board UUID from printer.cfg\
 Upload FW `python3 flash_can.py -i can0 -f ~/klipper/out/klipper.bin -u *UUID*`
-
-[Esoterical Guide](https://canbus.esoterical.online/toolhead_flashing.html)
