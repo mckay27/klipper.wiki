@@ -9,6 +9,8 @@ From Klipper directory (`~/klipper`)\
 `make menuconfig`\
 
 Use following options
+- Micro-controller Architecture (Raspberry Pi RP2040/RP235x)
+- Processor model (rp2040)
 - Bootloader offset (16KiB bootloader)
 - Communication interface (CAN bus)
     - (4) CAN RX gpio number
