@@ -17,4 +17,4 @@ Use following options
 
 From Katapult scripts directory (`~/Katapult/scripts`)
 Query for device `python3 flash_can.py -i can0 -q` and record UUID
-Upload FW `python3 flash_can.py -i can0 -f ~/klipper/out/klipper.bin -u *UUID*
+Upload FW `python3 flash_can.py -i can0 -f ~/klipper/out/klipper.bin -u *UUID*`
